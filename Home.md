@@ -1,0 +1,3 @@
+Welcome to the Toxicity wiki!
+In the realm of detection of lethal concentration, there is a set of methods that exist but they do not often account for the natural mortality in the bioassay. This prompts the detection of lethal concentrations to inaccuracy and residual into the environment. 
+We will try to elaborate on the detection of lethal concentration, the method for the determination, and most importantly some of the corrective methods. 
